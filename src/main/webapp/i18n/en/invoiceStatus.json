@@ -1,0 +1,11 @@
+{
+  "jhipsterSampleApplicationApp": {
+    "InvoiceStatus": {
+      "null": "",
+      "DRAFT": "DRAFT",
+      "SENT": "SENT",
+      "PAID": "PAID",
+      "OVERDUE": "OVERDUE"
+    }
+  }
+}
