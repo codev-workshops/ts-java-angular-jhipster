@@ -1,0 +1,34 @@
+{
+  "jhipsterSampleApplicationApp": {
+    "invoice": {
+      "home": {
+        "title": "Invoices",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Invoice",
+        "createOrEditLabel": "Create or edit an Invoice",
+        "notFound": "No Invoices found"
+      },
+      "created": "A new Invoice is created with identifier {{ param }}",
+      "updated": "An Invoice is updated with identifier {{ param }}",
+      "deleted": "An Invoice is archived with identifier {{ param }}",
+      "action": {
+        "archive": "Archive"
+      },
+      "delete": {
+        "title": "Confirm archive operation",
+        "question": "Are you sure you want to archive Invoice {{ id }}?"
+      },
+      "detail": {
+        "title": "Invoice"
+      },
+      "id": "ID",
+      "number": "Number",
+      "date": "Date",
+      "dueDate": "Due Date",
+      "amount": "Amount",
+      "status": "Status",
+      "deletedField": "Deleted",
+      "bankAccount": "Bank Account"
+    }
+  }
+}

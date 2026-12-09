@@ -1,0 +1,60 @@
+{
+  "annotations": {
+    "changelogDate": "20261209073000"
+  },
+  "changelogDate": "20261209073000",
+  "dto": "no",
+  "entityTableName": "invoice",
+  "fields": [
+    {
+      "fieldId": 1,
+      "fieldName": "number",
+      "fieldType": "String",
+      "fieldValidateRules": ["required"]
+    },
+    {
+      "fieldId": 2,
+      "fieldName": "date",
+      "fieldType": "LocalDate",
+      "fieldValidateRules": ["required"]
+    },
+    {
+      "fieldId": 3,
+      "fieldName": "dueDate",
+      "fieldType": "LocalDate"
+    },
+    {
+      "fieldId": 4,
+      "fieldName": "amount",
+      "fieldType": "BigDecimal",
+      "fieldValidateRules": ["required"]
+    },
+    {
+      "fieldId": 5,
+      "fieldName": "status",
+      "fieldType": "InvoiceStatus",
+      "fieldValidateRules": ["required"],
+      "fieldValues": "DRAFT,SENT,PAID,OVERDUE"
+    },
+    {
+      "fieldId": 6,
+      "fieldName": "deleted",
+      "fieldType": "Boolean",
+      "fieldValidateRules": ["required"]
+    }
+  ],
+  "name": "Invoice",
+  "pagination": "no",
+  "relationships": [
+    {
+      "otherEntityField": "name",
+      "otherEntityName": "bankAccount",
+      "relationshipId": 1,
+      "relationshipName": "bankAccount",
+      "relationshipSide": "left",
+      "relationshipType": "many-to-one"
+    }
+  ],
+  "searchEngine": "no",
+  "service": "serviceClass"
+}
